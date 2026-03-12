@@ -1,6 +1,6 @@
 #include <stdio.h>
 int main() {
-    printf("Phien ban 1\n");
+    printf("Phien ban 2\n");
     return 0;
-    
+
 }
